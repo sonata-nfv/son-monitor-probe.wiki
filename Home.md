@@ -2,7 +2,7 @@
 
 # Sonata's Monitoring Probes
 Sonata's monitoring system provides three probes for collecting data from: 
- * Cloud infrastuctures (openstack) 
+ * [[Cloud infrastuctures (openstack)]] 
  * [[VNFs|VNF monitoring]]
- * Service Platform
- * ODL server
+ * [[Service Platform]]
+ * [[ODL server]]
