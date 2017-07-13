@@ -27,6 +27,6 @@ node_name: pop_vim
 b. Execute the probe
   
 ```
-sudo pyhton opensdatacollector.py
+sudo python opensdatacollector.py
 ```
 
