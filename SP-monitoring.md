@@ -12,14 +12,14 @@ Supported monitoring metrics are:
 
 ## Installation
 
-Build container
+**Build container**
 ```
 git clone https://github.com/sonata-nfv/son-monitor-probe.git
 cd son-monitor-probe
 sudo docker build -f sp_mon/Dockerfile -t son-sp-mon .
 ```
 
-Run monitoring probe as container
+**Run monitoring probe as container**
 ```
 sudo docker run --net="host" -e "NODE_NAME=INT-SRV-1" -e "PROM_SRV=http://sp.int2.sonata-nfv.eu:9091/metrics" --privileged=true -d -v /var/run/docker.sock:/var/run/docker.sock -v /proc:/myhost/proc -v /:/rootfs:ro son-sp-mon
 ```
