@@ -19,6 +19,7 @@ The easiest way to deploy monitoring probe is as docker container but it can be 
 
 ```
 git clone https://github.com/sonata-nfv/son-monitor-probe.git
+cd son-monitor-probe
 sudo docker build -f vm_mon/Dockerfile -t son-vm-probe .
 ```
 
