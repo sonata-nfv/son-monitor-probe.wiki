@@ -13,7 +13,7 @@ The easiest way to deploy monitoring probe is as docker container but it can be 
 ### Using container
 
 **Dependencies**
- * Docker
+ * docker-engine 1.10.2
 
 **1. Build container**
 
