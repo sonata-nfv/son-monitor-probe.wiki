@@ -1,4 +1,4 @@
-Sonata's Service platform monitoring client is used in order to gather monitoring data from VM and containers which hosts sonatas servives and push them to monitoring server. 
+Sonata's Service platform monitoring client is used in order to gather monitoring data from VM and containers which hosts Sonata's servives and push them to monitoring server. 
 
 Supported monitoring metrics are:
  * cpu usage
@@ -14,7 +14,9 @@ Supported monitoring metrics are:
 
 Build container
 ```
-sudo docker build -t son-sp-mon .
+git clone https://github.com/sonata-nfv/son-monitor-probe.git
+cd son-monitor-probe
+sudo docker build -f sp_mon/Dockerfile -t son-sp-mon .
 ```
 
 Run monitoring probe as container
