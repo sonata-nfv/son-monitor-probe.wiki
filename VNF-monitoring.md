@@ -10,7 +10,7 @@ Supported monitoring metrics are:
 ## Installation
 The easiest way to deploy monitoring probe is as docker container but it can be installed also as a service if you don't want to run docker engine only for this component. 
 
-###a. Using container
+### Using container
 
 **Dependencies**
  * Docker
@@ -22,13 +22,13 @@ git clone https://github.com/sonata-nfv/son-monitor-probe.git
 sudo docker build -f vm_mon/Dockerfile -t son-vm-probe .
 ```
 
-**2. Run probe **
+**2. Run probe**
 
 ```
 sudo docker run -d --name son-vm-probe -e NODE_NAME=VNF_1 -e PROM_SRV=http://<pushgateway_ip>:<port>/metrics --net="host" --privileged=true  -v /proc:/myhost/proc -v /:/rootfs:ro son-vm-probe
 ```  
 
-##b. As service
+### As service
 
 **Dependencies**
  * python 2.7
@@ -47,25 +47,25 @@ sudo mv son-monitor-probe/vm_mon/* /opt/Monitoring/
 
 **2. Create service**
 
-Ubuntu 14
+**Ubuntu 14**
 
-Configure service
+* Configure service
 
 ```
 sudo mv /opt/Monitoring/mon-probe.conf /etc/init
 sudo start mon-probe
 ```
 
-Ubuntu 16
+**Ubuntu 16**
 
-Install python 2.7
+* Install python 2.7
 
 ```
 sudo apt-get update
 sudo apt-get install python2.7
 ``` 
 
-Configure service
+* Configure service
 
 ```
 sudo mv /opt/Monitoring/mon-probe.service  /etc/systemd/system/mon-probe.service
@@ -76,22 +76,22 @@ sudo systemctl start mon-probe.service
 
 **3. Remote probe reconfiguration (ssh)**
 
-Load new configuration file
+* Load new configuration file
 
 ```
 scp node.conf <user>@<vnf_ip>:~/
 ssh <user>@<vnf_ip> "sudo mv ~/node.conf /opt/Monitoring/node.conf"
 ```
 
-Restart service
+* Restart service
 
-Ubuntu 14
+**Ubuntu 14**
 
 ```
 ssh <user>@<vnf_ip> "sudo service mon-probe restart"
 ```
 
-Ubuntu 16
+**Ubuntu 16**
 
 ```
 ssh <user>@<vnf_ip> "sudo systemctl restart mon-probe.service"
