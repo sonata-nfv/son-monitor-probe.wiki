@@ -1,5 +1,5 @@
-Sonata's ODL (OpenDayLight) monitoring client is used in order to gather monitoring data from ODL servers and push them to monitoring server. 
-The url of the pushgateway monitoring server must be set in node.conf file 
+Sonata's ODL (OpenDayLight) monitoring client is used in order to gather monitoring data from ODL servers and push them to the monitoring server. 
+
 
 Supported monitoring metrics are:
  * port_state_live
