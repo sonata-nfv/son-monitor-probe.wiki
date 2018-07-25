@@ -6,5 +6,4 @@
 
  * OpenStack exporter that uses OpenStack API to collect data from all [[cloud infrastructures (openstack)|VIM monitoring]] 
  * VM exporter that collects data from Virtual Machines (VMs) hosting [[VNFs|VNF monitoring]]
- * VM and container exporter which runs inside the [[Service Platform|SP monitoring]] to collect data from its performance 
- * OpenFlow exporter that utilizes [[OpenDayLight API|ODL monitoring]] to collect data from the OpenFlow controller 
+ * VM and container exporter which runs inside the [[Service Platform|SP monitoring]] to collect data from its performance  
