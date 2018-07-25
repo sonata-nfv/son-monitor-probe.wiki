@@ -1,4 +1,4 @@
-Sonata's VNF monitoring client is used in order to gather monitoring data from VM's linux kernel (/proc/stat/, /proc/dev/net etc) and push them to monitoring server. 
+<p align="justify">Despite the fact that in 5GTANGO/SONATA VNFs can be monitored directly from NFVI using the appropriate [metric exporter](https://github.com/sonata-nfv/tng-monitor-infra/tree/master/mtrExporter), a VNF monitoring probe is provided as an alternative approach in order to gather monitoring data from VM's linux kernel (/proc/stat/, /proc/dev/net etc) and push them to the monitoring server.  
 The url of the pushgateway monitoring server must be set in node.conf file 
 
 Supported monitoring metrics are:
