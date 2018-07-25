@@ -1,7 +1,7 @@
-<p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/sonata_logo_400px.png" /></p>
+<p align="center"><img src="https://github.com/sonata-nfv/son-monitor/wiki/images/sonata-5gtango-logo-500px.png" /></p>
 
-# Sonata's Monitoring Probes
-One of the important issues to be addressed in this new era of 5G service management is related to network and service monitoring, demanding for the collection and processing of network, computation and storage resources involved in the lifecycle management of 5G services. So, It is important to collect monitoring data from as many as possible sources. In the implemented framework, there are four different types of sources for collecting data: 
+# 5GTango/Sonata Monitoring Probes
+<p align="justify">One of the important issues to be addressed in this new era of 5G service management is related to network and service monitoring, demanding for the collection and processing of network, computation and storage resources involved in the lifecycle management of 5G services. So, It is important to collect monitoring data from as many as possible sources. In the implemented framework, there are four different types of sources for collecting data: 
 
 
  * OpenStack exporter that uses OpenStack API to collect data from all [[cloud infrastructures (openstack)|VIM monitoring]] 
