@@ -1,4 +1,4 @@
-5GTango/Sonata service platform monitoring client is used in order to gather monitoring data from VM and containers which hosts Sonata's services and push them to the monitoring server. 
+<p align="justify">5GTANGO/SONATA service platform monitoring client is used in order to gather monitoring data from VM and containers which hosts Sonata's services and push them to the monitoring server. 
 
 Supported monitoring metrics are:
 
