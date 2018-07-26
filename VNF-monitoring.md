@@ -23,7 +23,7 @@ cd son-monitor-probe
 sudo docker build -f vm_mon/Dockerfile -t son-vm-probe .
 ```
 
-Alternately, you can pull the latest image from Sonata's repository in Docker Hub
+Alternatively, you can pull the latest image from Sonata's repository in Docker Hub
 
 ```
 sudo docker pull sonatanfv/son-monitor-probe:latest
